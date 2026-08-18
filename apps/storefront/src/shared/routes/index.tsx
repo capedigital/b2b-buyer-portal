@@ -25,6 +25,7 @@ const AccountSetting = lazy(() => import('@/pages/AccountSetting'));
 const AddressList = lazy(() => import('@/pages/AddressList'));
 const CompanyOrderList = lazy(() => import('@/pages/CompanyOrderList'));
 const Dashboard = lazy(() => import('@/pages/Dashboard'));
+const DigitalProducts = lazy(() => import('@/pages/DigitalProducts'));
 const ForgotPassword = lazy(() => import('@/pages/ForgotPassword'));
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const Invoice = lazy(() => import('@/pages/Invoice'));
@@ -46,6 +47,7 @@ const CompanyHierarchy = lazy(() => import('@/pages/CompanyHierarchy'));
 
 const routesMap: Record<string, LazyExoticComponent<(props: PageProps) => ReactElement>> = {
   '/dashboard': Dashboard,
+  '/digital-products': DigitalProducts,
   '/orders': MyOrders,
   '/company-orders': CompanyOrderList,
   '/invoice': Invoice,

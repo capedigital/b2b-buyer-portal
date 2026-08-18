@@ -204,6 +204,15 @@ export const routeList: (BuyerPortalRoute | RouteItem)[] = [
     idLang: 'global.navMenu.quoteDraft',
   },
   {
+    path: '/digital-products',
+    name: 'Digital products',
+    wsKey: 'digitalProducts',
+    isMenuItem: true,
+    permissions: accountSettingPermissions,
+    isTokenLogin: true,
+    idLang: 'global.navMenu.digitalProducts',
+  },
+  {
     path: '/accountSettings',
     name: 'Account settings',
     wsKey: 'accountSetting',
